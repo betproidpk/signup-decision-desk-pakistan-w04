@@ -1,2 +1,4 @@
 User-agent: *
-Disallow: /
+Allow: /
+
+Sitemap: https://betpro-login-sign-up.onrender.com/sitemap.xml

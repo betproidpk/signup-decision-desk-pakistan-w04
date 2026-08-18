@@ -1,42 +1,40 @@
-# W04 — Sign-Up Decision Desk Pakistan — Review Build v2
+# W04 — Sign-Up Decision Desk Pakistan — Production Deploy v1
 
-Status: REVIEW BUILD — NOINDEX
+Final production host:
+`https://betpro-login-sign-up.onrender.com/`
 
-## Render deployment
-Suggested Git repository:
-`signup-decision-desk-pakistan-w04`
+Formspree:
+`https://formspree.io/f/mwlewbbq`
 
-This package includes:
-- `render.yaml`
-- `build.sh`
-- root `index.html`
-- all seven support/legal routes
-- original image assets
-- review `robots.txt`
+## Production state
+- 8 HTML routes
+- index,follow
+- final self-canonicals
+- final Open Graph/Twitter metadata
+- JSON-LD on every route; Article schema on homepage
+- exact homepage GSC verification meta tag
+- production robots.txt
+- 8-URL sitemap.xml
+- live Formspree editorial form
+- honeypot and required sensitive-data safety confirmation
+- Privacy Policy names Formspree
+- one owner-page contextual backlink
+- one BetPro ID homepage contextual backlink
+- zero money-site links on support/legal routes
+- WhatsApp support route retained on every page
+- `/responsible-use/` included in the Render build
+- no review noindex controls remain
 
-Recommended Render path:
-1. Put the extracted contents in a GitHub repository.
-2. In Render, choose **New > Static Site** and connect that repository.
-3. If Render reads the Blueprint automatically, confirm the values.
-4. Otherwise use:
-   - Build Command: `bash build.sh`
-   - Publish Directory: `dist`
-5. Keep the service in review mode.
+## Deployment
+Commit the extracted contents to the existing W04 GitHub repository on `main`.
+The clean Render service should auto-deploy with:
+- Build Command: `bash build.sh`
+- Publish Directory: `dist`
 
-## Review safeguards
-- Every HTML route has `noindex,nofollow,noarchive`.
-- `robots.txt` blocks crawling.
-- `render.yaml` adds `X-Robots-Tag: noindex, nofollow, noarchive`.
-- Contact form is disabled.
-- No production sitemap or GSC verification is published.
-- Final canonicals wait until the generated `onrender.com` hostname is known.
-
-## Links
-- One homepage owner link:
-  https://betpro-id.pk/blog/betpro-login-sign-up/
-- Zero money-site links on support/legal routes.
-- WhatsApp on every HTML route:
-  https://sportsids.com/NewID
-
-## v2 target
-Clean review host: `https://betpro-login-sign-up.onrender.com/`
+## Closure checks
+1. Confirm homepage and all seven support/legal routes.
+2. Test one safe Formspree submission.
+3. Verify GSC.
+4. Submit `https://betpro-login-sign-up.onrender.com/sitemap.xml`.
+5. URL Inspection → Test Live URL → Request Indexing.
+6. Delete the old review service only after the clean production service passes.
