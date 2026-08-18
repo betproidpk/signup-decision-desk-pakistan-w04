@@ -1,6 +1,6 @@
 services:
   - type: web
-    name: signup-decision-desk-pakistan-w04
+    name: betpro-login-sign-up
     runtime: static
     plan: free
     buildCommand: bash build.sh

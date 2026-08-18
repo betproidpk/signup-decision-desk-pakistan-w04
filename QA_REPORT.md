@@ -1,22 +1,32 @@
-# W04 Review Build v1 — Static QA
+# W04 Review Build v2 — Static QA
 
 - PASS — Exactly 8 HTML routes
-- PASS — All routes one H1
-- PASS — All routes review noindex
-- PASS — All routes one WhatsApp control
-- PASS — Homepage one owner backlink
-- PASS — Support/legal routes zero owner backlinks
-- PASS — robots.txt blocks crawl
-- PASS — Render review X-Robots-Tag configured
-- PASS — Build command configured
-- PASS — Publish directory configured
-- PASS — Three WebP visuals present
-- PASS — Hero ALT present
-- PASS — Approved 3500-word article source retained
-- PASS — Exact focus phrase count retained
+- PASS — Responsible Use route exists
+- PASS — Build script publishes Responsible Use
+- PASS — All routes remain review noindex
+- PASS — robots.txt blocks crawling
+- PASS — Render review X-Robots config retained
+- PASS — Render service name aligned
+- PASS — One owner-page backlink
+- PASS — One BetPro ID homepage backlink
+- PASS — Zero money-site links on support/legal routes
+- PASS — One WhatsApp control on each route
+- PASS — What Works H2 contains supporting content
+- PASS — Public homepage internal W04/W12 labels removed
+- PASS — Public Editorial Policy W01-W04 labels removed
+- PASS — Locked article remains exactly 3,500 words
+- PASS — Exact focus phrase remains 26 occurrences
 
-## Live visual QA
-Pending after Render provides the public review URL.
+**Locked article words:** 3500
+**Exact `BetPro Login Sign Up` occurrences:** 26
 
-## Production status
-Not authorised. Keep noindex and robots Disallow until live QA passes.
+## v2 changes
+- Clean Render service name aligned.
+- Second contextual `BetPro ID` homepage backlink added.
+- Empty `What Works` H2 fixed.
+- Internal W-unit/SEO labels removed from public copy.
+- References cleaned.
+- Responsible Use route explicitly confirmed in package and build script.
+
+## Live QA
+Pending after v2 redeploy to `https://betpro-login-sign-up.onrender.com/`.

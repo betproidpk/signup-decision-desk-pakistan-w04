@@ -1,4 +1,4 @@
-# W04 — Sign-Up Decision Desk Pakistan — Review Build v1
+# W04 — Sign-Up Decision Desk Pakistan — Review Build v2
 
 Status: REVIEW BUILD — NOINDEX
 
@@ -37,3 +37,6 @@ Recommended Render path:
 - Zero money-site links on support/legal routes.
 - WhatsApp on every HTML route:
   https://sportsids.com/NewID
+
+## v2 target
+Clean review host: `https://betpro-login-sign-up.onrender.com/`
