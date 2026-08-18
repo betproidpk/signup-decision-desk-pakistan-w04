@@ -1,0 +1,18 @@
+services:
+  - type: web
+    name: signup-decision-desk-pakistan-w04
+    runtime: static
+    plan: free
+    buildCommand: bash build.sh
+    staticPublishPath: ./dist
+    autoDeployTrigger: commit
+    headers:
+      - path: /*
+        name: X-Robots-Tag
+        value: noindex, nofollow, noarchive
+      - path: /*
+        name: X-Content-Type-Options
+        value: nosniff
+      - path: /*
+        name: Referrer-Policy
+        value: strict-origin-when-cross-origin
